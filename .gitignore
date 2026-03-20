@@ -1,0 +1,10 @@
+# Compiled binaries
+devtool
+devtool.exe
+
+# Go build artifacts
+*.test
+*.out
+
+# Dependency directory (committed via go.sum instead)
+vendor/
